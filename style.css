@@ -57,15 +57,18 @@
 
 .texts {
     display: flex;
-    gap: 30px;
+    gap: 20px;
     white-space: nowrap;
-    margin-left:1%;
+    height: 30px;
+    
 }
 
 .searchs {
     display: flex;
     align-items: center;
-    gap: 15px;
+    height: 50px;
+    gap: 18px;
+    
 }
 
 .location {
@@ -115,7 +118,15 @@
 
 .package-section {
     display: flex;
+    height: 350px;
     justify-content: space-between;
+    justify-content: center;
+    white-space: nowrap;
+    gap: 15px;
+}
+
+.tirkf {
+  height: 20px;
 }
 
 section {
@@ -124,14 +135,12 @@ section {
   font-family: sans-serif;
 }
 
-h2 {
-  margin-bottom: 20px;
-}
 
 .travel-list {
   display: flex;
   gap: 20px;
-  justify-content: space-around;
+  justify-content: center;
+  justify-items: center;
 }
 
 .travel-item {
@@ -148,6 +157,11 @@ h2 {
 .travel-item p {
   margin-top: 8px;
   font-size: 14px;
+}
+
+.travel-list {
+  display: flex;
+  justify-content: space-between;
 }
 
 .membership-banner {
